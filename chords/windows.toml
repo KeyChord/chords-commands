@@ -1,15 +1,6 @@
-[config]
-name = "Windows"
-
-[config.js]
-module = '''
-import buildMenuHandler from 'dist/menu.js';
-export const menu = buildMenuHandler();
-'''
+name = "Windows Commands"
 
 [chords]
-'?/' = { name = "Global Apps" }
-
 '?,' = { name = "Universal Commands" }
 ',a' = { name = "Select All", shortcut = "ctrl+a" }
 ',s' = { name = "Save", shortcut = "ctrl+s" }

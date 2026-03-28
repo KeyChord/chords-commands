@@ -1,12 +1,6 @@
-[config]
-name = "macOS"
+name = "macOS Commands"
 
 [chords]
-'?/' = { name = "Global Apps" }
-
-# Comma because `Comma`nd
-# The comma is a special "global key" because it can be overriden by apps (for example, if an app uses cmd+shift+z instead of cmd+y for undo).
-# We define these "universal shortcuts" so that they work cross-platform (ctrl on Windows, cmd on macOS), and so we don't need to redefine them in every app
 '?,' = { name = "Universal Commands" }
 ',a' = { name = "Select All", shortcut = "cmd+a" }
 ',s' = { name = "Save", shortcut = "cmd+s" }
